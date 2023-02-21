@@ -1,0 +1,1 @@
+This wiki mostly holds documentation for the reddit bot (reddit_bot.py) and other related scripts. Please add to it sparingly.
